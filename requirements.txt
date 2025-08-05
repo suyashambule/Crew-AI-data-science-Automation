@@ -1,0 +1,17 @@
+crewai
+langchain
+langchain-openai
+openai
+tiktoken
+python-dotenv
+fastapi
+uvicorn
+streamlit
+pydantic
+requests
+ipykernel
+scikit-learn
+matplotlib
+seaborn
+numpy
+pandas
